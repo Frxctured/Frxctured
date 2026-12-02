@@ -1,7 +1,7 @@
 {
- "key": "9f21f86b",
+ "key": "f7ee2369",
  "stars": 15,
- "contributions": 286,
+ "contributions": 289,
  "repos": 9,
  "followers": 3,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   152973
+   193087
   ],
   [
    "CSS",
@@ -23,7 +23,7 @@
   ],
   [
    "TypeScript",
-   25334
+   27953
   ],
   [
    "JavaScript",
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null

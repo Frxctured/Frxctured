@@ -1,6 +1,6 @@
 {
- "key": "f7ee2369",
- "stars": 15,
+ "key": "6246a28",
+ "stars": 16,
  "contributions": 289,
  "repos": 9,
  "followers": 3,
@@ -128,9 +128,13 @@
    {
     "c": 3,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -146,7 +150,7 @@
    "url": "https://github.com/Frxctured/roblox-vfxmith",
    "text": "Make Roblox VFX like experienced artists do: a library of ~1,200 real open-source effects with exact layer values, effect-type studies, a Studio build/capture/review loop. Claude Code plugin.",
    "fork": false,
-   "stars": 15,
+   "stars": 16,
    "language": "Luau",
    "topics": []
   },

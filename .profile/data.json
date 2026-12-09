@@ -1,5 +1,5 @@
 {
- "key": "cdadd253",
+ "key": "6c810fb2",
  "stars": 26,
  "contributions": 305,
  "repos": 9,
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null

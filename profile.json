@@ -3,7 +3,7 @@
   "login": "Frxctured",
   "seed": "#B36CFF",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -18,23 +18,22 @@
     "buttons"
   ],
   "hidden": [
-    "streak",
-    "stats"
+    "streak"
   ],
   "hero": {
-    "greeting": "Hellooo, I'm",
+    "greeting": "Helloooo, I'm",
     "name": "",
-    "subtitle": "I make random things that are usually just for fun and provide no real benefit to the world",
+    "subtitle": "Proffesional Vibecoder or something",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Zurich, Switzerland"
+        "label": "Earth"
       },
       {
-        "icon": "code",
-        "label": "Python · C# · Frontend stuff"
+        "icon": "brand:robloxstudio",
+        "label": "AI Plugins"
       }
     ]
   },
@@ -43,15 +42,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Fullstack Developer"
+        "label": "Developer that loves good UI"
+      },
+      {
+        "icon": "code",
+        "label": "Fullstack"
       },
       {
         "icon": "palette",
-        "label": "I love great UI/UX"
-      },
-      {
-        "icon": "stadia_controller",
-        "label": "I play Terraria 👀"
+        "label": "I like helping people out. FOSS fits that"
       }
     ]
   },
@@ -59,69 +58,45 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Languages",
+        "title": "Lanugages",
         "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
           {
             "icon": "brand:python",
             "label": "Python"
           },
           {
-            "icon": "brand:cplusplus",
-            "label": "C# (No C# logo?)"
-          },
-          {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
+            "icon": "brand:luau",
+            "label": "Luau"
           }
         ]
       },
       {
-        "title": "Tools",
+        "title": "Dev Environment",
         "items": [
-          {
-            "icon": "brand:git",
-            "label": "Git"
-          },
-          {
-            "icon": "brand:claudecode",
-            "label": "Claude Code"
-          },
-          {
-            "icon": "brand:vscodium",
-            "label": "VSCode/Codium"
-          }
-        ]
-      },
-      {
-        "title": "Environment",
-        "items": [
-          {
-            "icon": "brand:cachyos",
-            "label": "CachyOS (Linux)"
-          },
           {
             "icon": "brand:fishshell",
             "label": "Fish shell"
           },
           {
-            "icon": "brand:niri",
-            "label": "Niri (Inir dotfiles are so good)"
+            "icon": "brand:cachyos",
+            "label": "CachyOS"
+          },
+          {
+            "icon": "brand:claude",
+            "label": "Claude Code"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "lyritty",
-      "pymaze"
-    ],
-    "overrides": {
-      "pymaze": {
-        "icon": "brand:python"
-      }
-    },
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -146,23 +121,29 @@
     "items": [
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/users/627195082499555348"
+        "url": "https://discord.gg/4heKfENnC"
       },
       {
-        "icon": "brand:instagram",
-        "url": "https://instagram.com/frxctured0"
+        "icon": "brand:roblox",
+        "url": "https://roblox.com/users/10957844286/profile"
       },
       {
-        "icon": "brand:steam",
-        "url": "https://steamcommunity.com/id/frxctured0/"
+        "icon": "brand:github",
+        "url": "https://github.com/frxctured"
       }
     ],
     "variant": "chip",
     "fill": "brand",
-    "card": false
+    "card": true
   },
   "buttons": {
     "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://frxctured.com",
+        "style": "filled"
+      },
       {
         "icon": "book_2",
         "label": "All repositories",

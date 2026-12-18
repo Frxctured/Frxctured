@@ -1,5 +1,5 @@
 {
- "key": "c3eaaba0",
+ "key": "fcba3260",
  "stars": 30,
  "contributions": 310,
  "repos": 10,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 8
  },
  "pins": [

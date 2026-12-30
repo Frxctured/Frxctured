@@ -1,5 +1,5 @@
 {
- "key": "ac48a79a",
+ "key": "cfd19cc4",
  "stars": 42,
  "contributions": 319,
  "repos": 10,
@@ -123,9 +123,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null

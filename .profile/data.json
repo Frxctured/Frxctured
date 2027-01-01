@@ -1,5 +1,5 @@
 {
- "key": "caeab1a1",
+ "key": "dda4f21d",
  "stars": 44,
  "contributions": 319,
  "repos": 10,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
